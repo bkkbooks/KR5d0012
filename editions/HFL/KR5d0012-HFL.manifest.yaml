@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5d0012/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5d0012/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 淵源道妙洞真繼篇
+  date: '2015-08-29 00:59:11.560672'
+  source:
+    repository: kanripo
+    path: KR5d0012
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5d0012_000-HFL.yaml, hash: 'sha256:830204a2b3438da20ca9a4b57f9311bc7282da60e6e39ab636ccd1af5063023a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5d0012_000-HFL.markers.yaml, hash: 'sha256:5863f0575da9d09b6d89041a621df974a80139db71862d0d134e2920be72d909'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5d0012_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 17599
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:fabe02d787a345f6803ea55a1b1fdcf5c109f8d3be50b527ca8de6694a83ab74
